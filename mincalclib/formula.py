@@ -14,7 +14,8 @@ import scipy.constants
 
 from mincalclib.mineral_constants import dict_molecular_weights, dict_oxydes_by_formula, \
     dict_cations_by_formula, list_oxides_order, list_cations_order, dict_mineral_oxigens, dict_cation_labels
-from numpy import math
+##from numpy import math
+import math
 
 #####################
 
