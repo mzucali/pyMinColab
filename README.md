@@ -15,6 +15,7 @@ This is a basic code to re-calculate mineral structural formula for rock-forming
 - Stima Fe3+ (metodi Droop 1987 e Y-site per garnet)
 - End-members pirosseno corretti (Di/He split)
 - Notebook migliorato: validazione ambiente, error handling, anteprima risultati
+- **Visualizzazione grafica**: diagrammi ternari (garnet Py-Alm-Gr, pirosseno En-Fs-Wo) e istogrammi distribuzione cationi
 
 ## HOW TO USE IT
 
